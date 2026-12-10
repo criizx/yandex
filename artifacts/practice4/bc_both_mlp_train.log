@@ -1,0 +1,114 @@
+Device: cuda
+Loaded 10000 episodes, 456149 steps from dataset/train_10k
+[cache_ram] Pre-decoded 456149 frames (9.66 GB uint8) in 248.2s | diff0=0.000000, diffl=0.000000
+Loaded 200 episodes, 9630 steps from dataset/eval
+[cache_ram] Pre-decoded 9630 frames (0.20 GB uint8) in 6.5s | diff0=0.000000, diffl=0.000000
+
+Обучение: bc_both_mlp
+  Train: 456149 steps | Eval: 9630 steps
+  Epochs: 100 | Batch: 64 | LR: 0.0001
+
+  [cache_ram] Using vectorized uint8 batch transfer (FP32 exact)
+Epoch   1/100 | train_loss: 0.0517 | eval_loss: 0.0317 | 203s
+Epoch   2/100 | train_loss: 0.0258 | eval_loss: 0.0277 | 200s
+Epoch   3/100 | train_loss: 0.0196 | eval_loss: 0.0227 | 200s
+Epoch   4/100 | train_loss: 0.0161 | eval_loss: 0.0207 | 198s
+Epoch   5/100 | train_loss: 0.0136 | eval_loss: 0.0199 | 204s
+Epoch   6/100 | train_loss: 0.0119 | eval_loss: 0.0176 | 202s
+Epoch   7/100 | train_loss: 0.0106 | eval_loss: 0.0172 | 202s
+Epoch   8/100 | train_loss: 0.0095 | eval_loss: 0.0151 | 204s
+Epoch   9/100 | train_loss: 0.0087 | eval_loss: 0.0159 | 200s
+Epoch  10/100 | train_loss: 0.0079 | eval_loss: 0.0151 | 202s
+Epoch  11/100 | train_loss: 0.0073 | eval_loss: 0.0144 | 198s
+Epoch  12/100 | train_loss: 0.0068 | eval_loss: 0.0142 | 202s
+Epoch  13/100 | train_loss: 0.0063 | eval_loss: 0.0148 | 194s
+Epoch  14/100 | train_loss: 0.0059 | eval_loss: 0.0144 | 202s
+Epoch  15/100 | train_loss: 0.0055 | eval_loss: 0.0140 | 198s
+Epoch  16/100 | train_loss: 0.0052 | eval_loss: 0.0139 | 202s
+Epoch  17/100 | train_loss: 0.0049 | eval_loss: 0.0133 | 196s
+Epoch  18/100 | train_loss: 0.0047 | eval_loss: 0.0130 | 200s
+Epoch  19/100 | train_loss: 0.0044 | eval_loss: 0.0127 | 196s
+Epoch  20/100 | train_loss: 0.0042 | eval_loss: 0.0141 | 203s
+Epoch  21/100 | train_loss: 0.0040 | eval_loss: 0.0131 | 201s
+Epoch  22/100 | train_loss: 0.0038 | eval_loss: 0.0127 | 205s
+Epoch  23/100 | train_loss: 0.0037 | eval_loss: 0.0130 | 202s
+Epoch  24/100 | train_loss: 0.0036 | eval_loss: 0.0123 | 203s
+Epoch  25/100 | train_loss: 0.0034 | eval_loss: 0.0128 | 197s
+Epoch  26/100 | train_loss: 0.0033 | eval_loss: 0.0124 | 202s
+Epoch  27/100 | train_loss: 0.0031 | eval_loss: 0.0121 | 212s
+Epoch  28/100 | train_loss: 0.0030 | eval_loss: 0.0118 | 232s
+Epoch  29/100 | train_loss: 0.0029 | eval_loss: 0.0124 | 220s
+Epoch  30/100 | train_loss: 0.0028 | eval_loss: 0.0119 | 237s
+Epoch  31/100 | train_loss: 0.0027 | eval_loss: 0.0116 | 233s
+Epoch  32/100 | train_loss: 0.0026 | eval_loss: 0.0121 | 228s
+Epoch  33/100 | train_loss: 0.0026 | eval_loss: 0.0116 | 199s
+Epoch  34/100 | train_loss: 0.0025 | eval_loss: 0.0120 | 202s
+Epoch  35/100 | train_loss: 0.0024 | eval_loss: 0.0121 | 200s
+Epoch  36/100 | train_loss: 0.0024 | eval_loss: 0.0120 | 198s
+Epoch  37/100 | train_loss: 0.0023 | eval_loss: 0.0116 | 197s
+Epoch  38/100 | train_loss: 0.0022 | eval_loss: 0.0129 | 199s
+Epoch  39/100 | train_loss: 0.0022 | eval_loss: 0.0116 | 201s
+Epoch  40/100 | train_loss: 0.0021 | eval_loss: 0.0121 | 198s
+Epoch  41/100 | train_loss: 0.0021 | eval_loss: 0.0117 | 196s
+Epoch  42/100 | train_loss: 0.0021 | eval_loss: 0.0118 | 199s
+Epoch  43/100 | train_loss: 0.0020 | eval_loss: 0.0115 | 202s
+Epoch  44/100 | train_loss: 0.0019 | eval_loss: 0.0117 | 198s
+Epoch  45/100 | train_loss: 0.0020 | eval_loss: 0.0113 | 201s
+Epoch  46/100 | train_loss: 0.0018 | eval_loss: 0.0114 | 212s
+Epoch  47/100 | train_loss: 0.0018 | eval_loss: 0.0116 | 207s
+Epoch  48/100 | train_loss: 0.0018 | eval_loss: 0.0110 | 209s
+Epoch  49/100 | train_loss: 0.0017 | eval_loss: 0.0117 | 205s
+Epoch  50/100 | train_loss: 0.0017 | eval_loss: 0.0123 | 200s
+Epoch  51/100 | train_loss: 0.0017 | eval_loss: 0.0117 | 200s
+Epoch  52/100 | train_loss: 0.0016 | eval_loss: 0.0109 | 199s
+Epoch  53/100 | train_loss: 0.0016 | eval_loss: 0.0113 | 203s
+Epoch  54/100 | train_loss: 0.0016 | eval_loss: 0.0106 | 201s
+Epoch  55/100 | train_loss: 0.0015 | eval_loss: 0.0107 | 198s
+Epoch  56/100 | train_loss: 0.0015 | eval_loss: 0.0113 | 199s
+Epoch  57/100 | train_loss: 0.0015 | eval_loss: 0.0116 | 201s
+Epoch  58/100 | train_loss: 0.0015 | eval_loss: 0.0114 | 200s
+Epoch  59/100 | train_loss: 0.0014 | eval_loss: 0.0119 | 197s
+Epoch  60/100 | train_loss: 0.0015 | eval_loss: 0.0107 | 202s
+Epoch  61/100 | train_loss: 0.0014 | eval_loss: 0.0104 | 198s
+Epoch  62/100 | train_loss: 0.0014 | eval_loss: 0.0107 | 203s
+Epoch  63/100 | train_loss: 0.0013 | eval_loss: 0.0120 | 200s
+Epoch  64/100 | train_loss: 0.0013 | eval_loss: 0.0108 | 202s
+Epoch  65/100 | train_loss: 0.0013 | eval_loss: 0.0112 | 199s
+Epoch  66/100 | train_loss: 0.0013 | eval_loss: 0.0109 | 200s
+Epoch  67/100 | train_loss: 0.0013 | eval_loss: 0.0108 | 197s
+Epoch  68/100 | train_loss: 0.0012 | eval_loss: 0.0117 | 201s
+Epoch  69/100 | train_loss: 0.0012 | eval_loss: 0.0108 | 199s
+Epoch  70/100 | train_loss: 0.0012 | eval_loss: 0.0108 | 198s
+Epoch  71/100 | train_loss: 0.0012 | eval_loss: 0.0112 | 202s
+Epoch  72/100 | train_loss: 0.0012 | eval_loss: 0.0109 | 204s
+Epoch  73/100 | train_loss: 0.0012 | eval_loss: 0.0107 | 200s
+Epoch  74/100 | train_loss: 0.0011 | eval_loss: 0.0110 | 203s
+Epoch  75/100 | train_loss: 0.0012 | eval_loss: 0.0112 | 197s
+Epoch  76/100 | train_loss: 0.0011 | eval_loss: 0.0110 | 200s
+Epoch  77/100 | train_loss: 0.0011 | eval_loss: 0.0111 | 200s
+Epoch  78/100 | train_loss: 0.0011 | eval_loss: 0.0105 | 198s
+Epoch  79/100 | train_loss: 0.0011 | eval_loss: 0.0105 | 201s
+Epoch  80/100 | train_loss: 0.0011 | eval_loss: 0.0107 | 197s
+Epoch  81/100 | train_loss: 0.0010 | eval_loss: 0.0109 | 199s
+Epoch  82/100 | train_loss: 0.0011 | eval_loss: 0.0105 | 200s
+Epoch  83/100 | train_loss: 0.0010 | eval_loss: 0.0108 | 200s
+Epoch  84/100 | train_loss: 0.0010 | eval_loss: 0.0104 | 197s
+Epoch  85/100 | train_loss: 0.0010 | eval_loss: 0.0105 | 201s
+Epoch  86/100 | train_loss: 0.0010 | eval_loss: 0.0104 | 203s
+Epoch  87/100 | train_loss: 0.0009 | eval_loss: 0.0109 | 198s
+Epoch  88/100 | train_loss: 0.0009 | eval_loss: 0.0107 | 199s
+Epoch  89/100 | train_loss: 0.0009 | eval_loss: 0.0109 | 200s
+Epoch  90/100 | train_loss: 0.0009 | eval_loss: 0.0107 | 199s
+Epoch  91/100 | train_loss: 0.0009 | eval_loss: 0.0109 | 201s
+Epoch  92/100 | train_loss: 0.0009 | eval_loss: 0.0106 | 197s
+Epoch  93/100 | train_loss: 0.0009 | eval_loss: 0.0109 | 198s
+Epoch  94/100 | train_loss: 0.0009 | eval_loss: 0.0108 | 195s
+Epoch  95/100 | train_loss: 0.0009 | eval_loss: 0.0108 | 201s
+Epoch  96/100 | train_loss: 0.0009 | eval_loss: 0.0106 | 205s
+Epoch  97/100 | train_loss: 0.0009 | eval_loss: 0.0106 | 199s
+Epoch  98/100 | train_loss: 0.0009 | eval_loss: 0.0105 | 205s
+Epoch  99/100 | train_loss: 0.0008 | eval_loss: 0.0108 | 240s
+Epoch 100/100 | train_loss: 0.0008 | eval_loss: 0.0110 | 237s
+
+Checkpoint saved: logs/bc_both_mlp/checkpoints/last.pt
+Best checkpoint: logs/bc_both_mlp/checkpoints/best.pt (epoch 86, eval_loss=0.0104)
